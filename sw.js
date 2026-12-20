@@ -1,4 +1,4 @@
-const CACHE_NAME = 'seguimiento-compras-v2';
+const CACHE_NAME = 'seguimiento-compras-v3';
 const ASSETS = [
   '/seguimiento-compras/',
   '/seguimiento-compras/index.html',
